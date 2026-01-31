@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@import "./base/reset.css";
+
+@import "./themes/variables.css";
+@import "./themes/animations.css";

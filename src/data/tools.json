@@ -1,0 +1,37 @@
+[
+  {
+    "id": "json-formatter",
+    "name": "JSON Formatter",
+    "description": "Format and validate JSON data",
+    "category": "Development",
+    "icon": "FileJson"
+  },
+  {
+    "id": "base64-converter",
+    "name": "Base64 Converter",
+    "description": "Encode and decode Base64 strings",
+    "category": "Development",
+    "icon": "ArrowRightLeft"
+  },
+  {
+    "id": "color-picker",
+    "name": "Color Picker",
+    "description": "Pick and convert colors (HEX, RGB, HSL)",
+    "category": "Design",
+    "icon": "Palette"
+  },
+  {
+    "id": "uuid-generator",
+    "name": "UUID Generator",
+    "description": "Generate unique identifiers",
+    "category": "Development",
+    "icon": "Fingerprint"
+  },
+  {
+    "id": "text-diff",
+    "name": "Text Diff",
+    "description": "Compare two texts and find differences",
+    "category": "Utility",
+    "icon": "GitCompare"
+  }
+]
